@@ -464,7 +464,7 @@ Cada modo de juego es una ruta dinámica (`/[contentType]/train/[gameMode]`) que
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia AGPL 3.0 - consulta el archivo [LICENSE.md](LICENSE.md) para más detalles.
+Este proyecto está bajo la Licencia AGPL 3.0 - consulta el archivo [LICENSE.md](../../LICENSE.md) para más detalles.
 
 ---
 

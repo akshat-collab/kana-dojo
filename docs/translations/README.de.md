@@ -442,7 +442,7 @@ Jeder Spielmodus ist eine dynamische Route (`/[contentType]/train/[gameMode]`), 
 
 ## 🤝 Mitwirken (Contributing)
 
-Beiträge sind willkommen! KanaDojo ist ein Open-Source-Projekt, das von der Community für die Community entwickelt wurde. Lesen Sie [CONTRIBUTING.md](CONTRIBUTING.md) für detailliertere Informationen zum Mitwirken.
+Beiträge sind willkommen! KanaDojo ist ein Open-Source-Projekt, das von der Community für die Community entwickelt wurde. Lesen Sie [CONTRIBUTING.md](../../CONTRIBUTING.md) für detailliertere Informationen zum Mitwirken.
 
 ### So können Sie beitragen
 
@@ -466,7 +466,7 @@ Beiträge sind willkommen! KanaDojo ist ein Open-Source-Projekt, das von der Com
 
 ## 📄 Lizenz
 
-Dieses Projekt ist unter der **AGPL 3.0 Lizenz** lizenziert – Details finden Sie in der Datei [LICENSE.md](LICENSE.md).
+Dieses Projekt ist unter der **AGPL 3.0 Lizenz** lizenziert – Details finden Sie in der Datei [LICENSE.md](../../LICENSE.md).
 
 ---
 

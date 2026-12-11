@@ -435,7 +435,7 @@ kanadojo/
 
 ## 🤝 貢獻
 
-歡迎貢獻！KanaDojo 是一個開放原始碼專案，由社群打造、為社群服務，更多貢獻資訊請參考 [CONTRIBUTING.md](CONTRIBUTING.md)。
+歡迎貢獻！KanaDojo 是一個開放原始碼專案，由社群打造、為社群服務，更多貢獻資訊請參考 [CONTRIBUTING.md](../../CONTRIBUTING.md)。
 
 ### 如何貢獻
 
@@ -459,7 +459,7 @@ kanadojo/
 
 ## 📄 授權條款
 
-此專案採用 AGPL 3.0 授權，詳情請見 [LICENSE.md](LICENSE.md) 檔案。
+此專案採用 AGPL 3.0 授權，詳情請見 [LICENSE.md](../../LICENSE.md) 檔案。
 
 ---
 

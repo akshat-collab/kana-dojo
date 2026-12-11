@@ -464,7 +464,7 @@ Contribuições são bem-vindas! KanaDojo é um projeto de código aberto constr
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a Licença AGPL 3.0 - veja o arquivo [LICENSE.md](LICENSE.md) para detalhes.
+Este projeto está licenciado sob a Licença AGPL 3.0 - veja o arquivo [LICENSE.md](../../LICENSE.md) para detalhes.
 
 ---
 

@@ -405,7 +405,7 @@ kanadojo/
 
 ## 🤝 Contribuer
 
-Les contributions sont les bienvenues ! KanaDojo est un projet open-source construit par la communauté, pour la communauté. Consultez [CONTRIBUTING.md](CONTRIBUTING.md) pour plus d'informations détaillées sur la façon de contribuer.
+Les contributions sont les bienvenues ! KanaDojo est un projet open-source construit par la communauté, pour la communauté. Consultez [CONTRIBUTING.md](../../CONTRIBUTING.md) pour plus d'informations détaillées sur la façon de contribuer.
 
 ### Comment Contribuer
 
@@ -427,7 +427,7 @@ Les contributions sont les bienvenues ! KanaDojo est un projet open-source const
 
 ## 📄 Licence
 
-Ce projet est sous licence AGPL 3.0 - voir le fichier [LICENSE.md](LICENSE.md) pour plus de détails.
+Ce projet est sous licence AGPL 3.0 - voir le fichier [LICENSE.md](../../LICENSE.md) pour plus de détails.
 
 <a id="acknowledgments"></a>
 

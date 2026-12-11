@@ -30,7 +30,7 @@ Nếu bạn fork dự án này, hãy thêm các huy hiệu này vào README củ
 [![Contributors](https://img.shields.io/github/contributors/YOUR_USERNAME/kana-dojo)](https://github.com/YOUR_USERNAME/kana-dojo/graphs/contributors)
 ```
 
-[Demo Trực tiếp](https://kanadojo.com) · [Tài liệu](./docs/) · [Đóng góp](./CONTRIBUTING.md)
+[Demo Trực tiếp](https://kanadojo.com) · [Tài liệu](../../docs/) · [Đóng góp](../../CONTRIBUTING.md)
 
 </div>
 
@@ -71,7 +71,7 @@ Mở [http://localhost:3000](http://localhost:3000) để bắt đầu học.
 npm run check
 ```
 
-> **Gặp vấn đề?** Xem [Hướng dẫn Khắc phục sự cố](./docs/TROUBLESHOOTING.md)
+> **Gặp vấn đề?** Xem [Hướng dẫn Khắc phục sự cố](../../docs/TROUBLESHOOTING.md)
 
 ## Ảnh chụp màn hình
 
@@ -93,23 +93,23 @@ npm run check
 
 ## Tài liệu
 
-| Tài liệu                                            | Mô tả                                       |
-| --------------------------------------------------- | ------------------------------------------- |
-| [Kiến trúc](./docs/ARCHITECTURE.md)                 | Cấu trúc dự án, mẫu thiết kế và quy ước     |
-| [Thiết kế UI](./docs/UI_DESIGN.md)                  | Chủ đề, kiểu dáng và hướng dẫn về component |
-| [Hướng dẫn Dịch thuật](./docs/TRANSLATION_GUIDE.md) | Cách dịch ứng dụng                          |
-| [Khắc phục sự cố](./docs/TROUBLESHOOTING.md)        | Các vấn đề thường gặp và giải pháp          |
-| [Tất cả Tài liệu](./docs/)                          | Mục lục tài liệu đầy đủ                     |
+| Tài liệu                                                | Mô tả                                       |
+| ------------------------------------------------------- | ------------------------------------------- |
+| [Kiến trúc](../../docs/ARCHITECTURE.md)                 | Cấu trúc dự án, mẫu thiết kế và quy ước     |
+| [Thiết kế UI](../../docs/UI_DESIGN.md)                  | Chủ đề, kiểu dáng và hướng dẫn về component |
+| [Hướng dẫn Dịch thuật](../../docs/TRANSLATION_GUIDE.md) | Cách dịch ứng dụng                          |
+| [Khắc phục sự cố](../../docs/TROUBLESHOOTING.md)        | Các vấn đề thường gặp và giải pháp          |
+| [Tất cả Tài liệu](../../docs/)                          | Mục lục tài liệu đầy đủ                     |
 
 ## Công nghệ sử dụng
 
 Next.js 15 · React 19 · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Framer Motion
 
-> Xem [tài liệu Kiến trúc](./docs/ARCHITECTURE.md) để biết chi tiết kỹ thuật đầy đủ.
+> Xem [tài liệu Kiến trúc](../../docs/ARCHITECTURE.md) để biết chi tiết kỹ thuật đầy đủ.
 
 ## Đóng góp
 
-Hoan nghênh mọi đóng góp! Cho dù bạn đang sửa lỗi, thêm tính năng, cải thiện tài liệu hay dịch thuật — hãy xem [CONTRIBUTING.md](./CONTRIBUTING.md) để bắt đầu.
+Hoan nghênh mọi đóng góp! Cho dù bạn đang sửa lỗi, thêm tính năng, cải thiện tài liệu hay dịch thuật — hãy xem [CONTRIBUTING.md](../../CONTRIBUTING.md) để bắt đầu.
 
 ## Lịch sử Star
 
@@ -121,7 +121,7 @@ Hoan nghênh mọi đóng góp! Cho dù bạn đang sửa lỗi, thêm tính nă
 
 ## Giấy phép
 
-Dự án này được cấp phép theo Giấy phép AGPL 3.0 — xem [LICENSE.md](./LICENSE.md) để biết chi tiết.
+Dự án này được cấp phép theo Giấy phép AGPL 3.0 — xem [LICENSE.md](../../LICENSE.md) để biết chi tiết.
 
 ## Liên kết
 

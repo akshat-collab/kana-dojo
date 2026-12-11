@@ -4,7 +4,7 @@
 
 **KanaDojo 支持多语言，感谢社区贡献：**
 
-[English](../../README.md) **/** [Español](docs/translations/README.es.md) **/** [Français (in progress)](docs/translations/README.fr.md) **/** [Deutsch](docs/translations/README.de.md) **/** [Português](docs/translations/README.pt-br.md) **/** [Türkçe](docs/translations/README.tr.md) **/** 中文（简体）**/** [中文（繁體）](docs/translations/README.zh-tw.md) **/** [हिन्दी](docs/translations/README.hin.md) **/** <span dir="ltr">[العربية](docs/translations/README.ar.md)</span> **/** [Русский](docs/translations/README.ru.md)
+[English](../../README.md) **/** [Español](../../docs/translations/README.es.md) **/** [Français (in progress)](../../docs/translations/README.fr.md) **/** [Deutsch](../../docs/translations/README.de.md) **/** [Português](../../docs/translations/README.pt-br.md) **/** [Türkçe](../../docs/translations/README.tr.md) **/** 中文（简体）**/** [中文（繁體）](../../docs/translations/README.zh-tw.md) **/** [हिन्दी](../../docs/translations/README.hin.md) **/** <span dir="ltr">[العربية](../../docs/translations/README.ar.md)</span> **/** [Русский](../../docs/translations/README.ru.md)
 
 # KanaDojo かな道場
 
@@ -455,7 +455,7 @@ kanadojo/
 
 ## 🤝 参与贡献
 
-欢迎贡献！KanaDojo 是由社区构建、服务社区的开源项目。查看 [CONTRIBUTING.md](CONTRIBUTING.md) 了解更多贡献指南。
+欢迎贡献！KanaDojo 是由社区构建、服务社区的开源项目。查看 [CONTRIBUTING.md](../../CONTRIBUTING.md) 了解更多贡献指南。
 
 ### 如何贡献
 
@@ -479,7 +479,7 @@ kanadojo/
 
 ## 📄 许可证
 
-本项目基于 AGPL 3.0 许可协议开源——详见 [LICENSE.md](LICENSE.md)。
+本项目基于 AGPL 3.0 许可协议开源——详见 [LICENSE.md](../../LICENSE.md)。
 
 ---
 

@@ -5,16 +5,16 @@
 <details>
 <summary>README англійською (за замовчуванням)</summary>
 
-- [Español](./docs/translations/README.es.md)
-- [Français](./docs/translations/README.fr.md)
-- [Deutsch](./docs/translations/README.de.md)
-- [Português (pt-BR)](./docs/translations/README.pt-br.md)
-- [Русский](./docs/translations/README.ru.md)
-- [Türkçe](./docs/translations/README.tr.md)
-- [Tiếng Việt](./docs/translations/README.vi.md)
-- [Bahasa Indonesia](./docs/translations/README.id.md)
-- [中文（简体）](./docs/translations/README.zh-CN.md)
-- [中文（繁體）](./docs/translations/README.zh-tw.md)
+- [Español](../../docs/translations/README.es.md)
+- [Français](../../docs/translations/README.fr.md)
+- [Deutsch](../../docs/translations/README.de.md)
+- [Português (pt-BR)](../../docs/translations/README.pt-br.md)
+- [Русский](../../docs/translations/README.ru.md)
+- [Türkçe](../../docs/translations/README.tr.md)
+- [Tiếng Việt](../../docs/translations/README.vi.md)
+- [Bahasa Indonesia](../../docs/translations/README.id.md)
+- [中文（简体）](../../docs/translations/README.zh-CN.md)
+- [中文（繁體）](../../docs/translations/README.zh-tw.md)
 
 </details>
 
@@ -303,13 +303,13 @@ kanadojo/
 4. Запуште гілку
 5. Відкрийте Pull Request
 
-Детальніше: [CONTRIBUTING.md](CONTRIBUTING.md)
+Детальніше: [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
 <a id="license"></a>
 
 ## 📄 Ліцензія
 
-Цей проєкт ліцензований за **AGPL v3**. Деталі у файлі [LICENSE.md](LICENSE.md).
+Цей проєкт ліцензований за **AGPL v3**. Деталі у файлі [LICENSE.md](../../LICENSE.md).
 
 <a id="acknowledgments"></a>
 

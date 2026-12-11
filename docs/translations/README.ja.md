@@ -30,7 +30,7 @@
 [![Contributors](https://img.shields.io/github/contributors/YOUR_USERNAME/kana-dojo)](https://github.com/YOUR_USERNAME/kana-dojo/graphs/contributors)
 ```
 
-[ライブデモ](https://kanadojo.com) · [ドキュメント](./docs/) · [貢献方法](./CONTRIBUTING.md)
+[ライブデモ](https://kanadojo.com) · [ドキュメント](../../docs/) · [貢献方法](../../CONTRIBUTING.md)
 
 </div>
 
@@ -57,7 +57,7 @@ npm run dev
 
 [http://localhost:3000](http://localhost:3000) を開き、学習を開始しましょう。
 
-> **問題が発生しましたか？** [トラブルシューティングガイド](./docs/TROUBLESHOOTING.md) をご覧ください。
+> **問題が発生しましたか？** [トラブルシューティングガイド](../../docs/TROUBLESHOOTING.md) をご覧ください。
 
 ## スクリーンショット
 
@@ -79,23 +79,23 @@ npm run dev
 
 ## ドキュメント
 
-| ドキュメント                                        | 説明                                 |
-| --------------------------------------------------- | ------------------------------------ |
-| [アーキテクチャ](./docs/ARCHITECTURE.md)            | プロジェクト構造、パターン、規約     |
-| [UIデザイン](./docs/UI_DESIGN.md)                   | テーマ、スタイリング、コンポーネント |
-| [翻訳ガイド](./docs/TRANSLATION_GUIDE.md)           | 多言語化への参加方法                 |
-| [トラブルシューティング](./docs/TROUBLESHOOTING.md) | よくある問題と解決策                 |
-| [全ドキュメント一覧](./docs/)                       | 全てのドキュメント                   |
+| ドキュメント                                            | 説明                                 |
+| ------------------------------------------------------- | ------------------------------------ |
+| [アーキテクチャ](../../docs/ARCHITECTURE.md)            | プロジェクト構造、パターン、規約     |
+| [UIデザイン](../../docs/UI_DESIGN.md)                   | テーマ、スタイリング、コンポーネント |
+| [翻訳ガイド](../../docs/TRANSLATION_GUIDE.md)           | 多言語化への参加方法                 |
+| [トラブルシューティング](../../docs/TROUBLESHOOTING.md) | よくある問題と解決策                 |
+| [全ドキュメント一覧](../../docs/)                       | 全てのドキュメント                   |
 
 ## 技術スタック
 
 Next.js 15 · React 19 · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Framer Motion
 
-> 技術情報の詳細は [アーキテクチャドキュメント](./docs/ARCHITECTURE.md) をご覧ください。
+> 技術情報の詳細は [アーキテクチャドキュメント](../../docs/ARCHITECTURE.md) をご覧ください。
 
 ## 貢献（コントリビューション）について
 
-皆さまからの貢献を歓迎します！バグ修正、機能追加、ドキュメントの改善、翻訳など、どのような形でも大歓迎です。まずは [CONTRIBUTING.md](./CONTRIBUTING.md) をご確認ください。
+皆さまからの貢献を歓迎します！バグ修正、機能追加、ドキュメントの改善、翻訳など、どのような形でも大歓迎です。まずは [CONTRIBUTING.md](../../CONTRIBUTING.md) をご確認ください。
 
 ## スター数の推移
 
@@ -107,7 +107,7 @@ Next.js 15 · React 19 · TypeScript · Tailwind CSS · shadcn/ui · Zustand · 
 
 ## ライセンス
 
-このプロジェクトはAGPL 3.0ライセンスの下で公開されています。詳細は [LICENSE.md](./LICENSE.md) をご覧ください。
+このプロジェクトはAGPL 3.0ライセンスの下で公開されています。詳細は [LICENSE.md](../../LICENSE.md) をご覧ください。
 
 ## リンク
 

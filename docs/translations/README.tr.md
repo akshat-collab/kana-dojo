@@ -435,7 +435,7 @@ Her oyun modu, aşağıdaki işlevleri yerine getiren dinamik bir yoldur (`/[con
 
 ## 🤝 Katkıda Bulunma
 
-Katkılarınızı bekliyoruz! KanaDojo, topluluk tarafından topluluk için geliştirilen açık kaynaklı bir projedir. Nasıl katkıda bulunacağınıza dair daha ayrıntılı bilgi için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasına göz atın.
+Katkılarınızı bekliyoruz! KanaDojo, topluluk tarafından topluluk için geliştirilen açık kaynaklı bir projedir. Nasıl katkıda bulunacağınıza dair daha ayrıntılı bilgi için [CONTRIBUTING.md](../../CONTRIBUTING.md) dosyasına göz atın.
 
 ### Nasıl Katkıda Bulunulur?
 
@@ -457,7 +457,7 @@ Katkılarınızı bekliyoruz! KanaDojo, topluluk tarafından topluluk için geli
 
 ## 📄 Lisans
 
-Bu proje AGPL 3.0 Lisansı altında lisanslanmıştır - ayrıntılar için [LICENSE.md](LICENSE.md) dosyasına bakın.
+Bu proje AGPL 3.0 Lisansı altında lisanslanmıştır - ayrıntılar için [LICENSE.md](../../LICENSE.md) dosyasına bakın.
 
 <a id="acknowledgments"></a>
 

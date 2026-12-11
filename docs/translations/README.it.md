@@ -185,7 +185,7 @@ KanaDojo utilizza un'**architettura feature-based**, organizzando il codice per 
 - **`app/`** - App Router di Next.js con pagine e layout
 
 Ogni feature contiene componenti, store, dati, tipi e logica di business propri,permettendo sviluppo indipendente e comprensione rapida del codice.\
-Per maggiori dettagli: [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md).
+Per maggiori dettagli: [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md).
 
 <a id="getting-started"></a>
 
@@ -468,13 +468,13 @@ Ogni modalità è una route dinamica (`/[contentType]/train/[gameMode]`) che:
 
 ## 🤝 Contribuire
 
-I contributi sono ben accetti. KanaDojo è un progetto open-source costruito dalla community per la community. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) per più dettagli.
+I contributi sono ben accetti. KanaDojo è un progetto open-source costruito dalla community per la community. Consulta [CONTRIBUTING.md](../../CONTRIBUTING.md) per più dettagli.
 
 ### 🌍 Traduzioni
 
 Stiamo lavorando attivamente per rendere KanaDojo disponibile in diverse lingue! Se vuoi contribuire alle traduzioni:
 
-1. **Leggi la guida:** [docs/TRANSLATION_GUIDE.md](docs/TRANSLATION_GUIDE.md)
+1. **Leggi la guida:** [docs/TRANSLATION_GUIDE.md](../../docs/TRANSLATION_GUIDE.md)
 2. **Modifica i file JSON in** `core/i18n/locales/{lang}/`
 3. **Valida**: lancia `npm run i18n:validate`
 4. **Manda PR**: Apri una pull request con le tue traduzioni
@@ -562,7 +562,7 @@ Vuoi aiutare KanaDojo ad essere più visibile globalmente?
 
 **Come Aggiungere una Nuova Lingua**:
 
-1. Leggi la guida completa: [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md)
+1. Leggi la guida completa: [docs/ADDING_LANGUAGES.md](../../docs/ADDING_LANGUAGES.md)
 2. Crea i file per i metadati: `core/i18n/locales/{locale}/metadata.json`
 3. Traduci tutte le sezioni di metadati (vedi gli esempi per Francese/Tedesco)
 4. Aggiungi la locazione a `core/i18n/routing.ts`
@@ -584,7 +584,7 @@ Vuoi aiutare KanaDojo ad essere più visibile globalmente?
 
 **Performance**: Impatto server developer zero, ~30-60 secondi di build time per lingua
 
-Vedi [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md) per istruzioni complete, pratiche migliori SEO, e risoluzione problemi.
+Vedi [docs/ADDING_LANGUAGES.md](../../docs/ADDING_LANGUAGES.md) per istruzioni complete, pratiche migliori SEO, e risoluzione problemi.
 
 ### Come Contribuire
 
@@ -606,7 +606,7 @@ Vedi [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md) per istruzioni complet
 
 ## 📄 Licenza
 
-Il progetto è distribuito sotto licenza AGPL 3.0 - vedi [LICENSE.md](LICENSE.md) per maggiori dettagli.
+Il progetto è distribuito sotto licenza AGPL 3.0 - vedi [LICENSE.md](../../LICENSE.md) per maggiori dettagli.
 
 <a id="acknowledgments"></a>
 
